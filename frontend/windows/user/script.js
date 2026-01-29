@@ -138,19 +138,22 @@ document.querySelector('.clear-all').addEventListener('click', () => {
 
 
 document.querySelector('.confirm-order').addEventListener('click', async () => {
-    fetchGet('dashboard')
-        .then(async dashboard => {
-            products_ordered = JSON.parse(sessionStorage.getItem('products'));
 
-            dashboard.sales = JSON.stringify(products_ordered.length);
+    products_ordered = JSON.parse(sessionStorage.getItem('products'));
 
+    // console.log(products_ordered);
+    products_ordered.forEach(order => {
 
-            console.log(dashboard);
-            await fetchPost('dashboard', dashboard)
-            .then(result => console.log(result));
-        })
-        .catch(e => console.log('dashboard:', e))
+        fetchPost('orders', {
+            productId: order.id,
+            name: order.name,
+            price: order.price
+        });
 
+        sessionStorage.clear();
+        renderProducts();
+        
+    });
 })
 
 

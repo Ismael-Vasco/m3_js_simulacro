@@ -1,52 +1,59 @@
 {
-    "users":[
-        {
-            "id": "1",
-            "name": "pedrito",
-            "email":  "pe@gmail.com",
-            "password": "123",
-            "rol": "Admin"
-        },
-        {
-            "id": "2",
-            "name": "user",
-            "email":  "user@gmail.com",
-            "password": "123",
-            "rol": "User"
-        }
-
-    ],
-    "products":[
-        {
-            "id": "1",
-            "img": "https://searafoodsme.com/wp-content/uploads/2022/04/Beef-Burger1080x720px.jpg",
-            "name": "Classic Beef Burger",
-            "price": 6.99,
-            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem sunt voluptatum fugit. Hic libero, et rem officia laborum adipisci, aspernatur veniam eius suscipit."
-        },
-        {
-            "id": "3",
-            "img": "https://searafoodsme.com/wp-content/uploads/2022/04/Beef-Burger1080x720px.jpg",
-            "name": "Classic Beef Burger",
-            "price": 6.99,
-            "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem sunt voluptatum fugit. Hic libero, et rem officia laborum adipisci, aspernatur veniam eius suscipit."
-        }
-    ],
-    "orders":[
-
-    ],
-    "sales":0,
-
-
-    "dashboard":{
-        "users":[
-            {
-                "admin":"1",
-                "users":"1"
-            }
-        ],
-        "sales":"0",
-        "products":"1"
-
+  "users": [
+    {
+      "id": "1",
+      "name": "pedrito",
+      "email": "pe@gmail.com",
+      "password": "123",
+      "rol": "Admin"
+    },
+    {
+      "id": "2",
+      "name": "user",
+      "email": "user@gmail.com",
+      "password": "123",
+      "rol": "User"
     }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "img": "https://searafoodsme.com/wp-content/uploads/2022/04/Beef-Burger1080x720px.jpg",
+      "name": "Classic Beef Burger",
+      "price": 6.99,
+      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem sunt voluptatum fugit. Hic libero, et rem officia laborum adipisci, aspernatur veniam eius suscipit."
+    },
+    {
+      "id": "3",
+      "img": "https://searafoodsme.com/wp-content/uploads/2022/04/Beef-Burger1080x720px.jpg",
+      "name": "Classic Beef Burger",
+      "price": 6.99,
+      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem sunt voluptatum fugit. Hic libero, et rem officia laborum adipisci, aspernatur veniam eius suscipit."
+    }
+  ],
+  "orders": [
+    {
+      "id": "da1c",
+      "productId": "3",
+      "name": "Classic Beef Burger",
+      "price": 6.99
+    },
+    {
+      "id": "262f",
+      "productId": "1",
+      "name": "Classic Beef Burger",
+      "price": 6.99
+    }
+  ],
+  "sales": 0,
+  "dashboard": {
+    "users": [
+      {
+        "admin": "1",
+        "users": "1"
+      }
+    ],
+    "sales": "0",
+    "products": "1"
+  }
 }

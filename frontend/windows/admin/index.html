@@ -45,29 +45,35 @@
                 <div class="row mt-3 px-2">
 
                     <!--cards zone-->
-                    <div class="col col-lg-9 h-100 p-3 d-flex flex-column align-items-center">
+                    <div class="col col-lg-9 p-3 d-flex flex-column align-items-center">
                         <div class="card bg-light w-75 border-0">
                             <div class="d-flex flex-wrap justify-content-between">
                                 <h1 class="fw-bold">Recent Orders</h1>
-                                <nav class="navbar bg-light">
-                                    <div class="container-fluid">
-                                        <form class="d-flex" role="search">
-                                            <input class="form-control me-2" type="search" placeholder="Search Food"
-                                                aria-label="Search">
-                                        </form>
-                                    </div>
-                                </nav>
+                                <div class="card-text d-flex flex-row justify-content-between">
+                                    <button class="border-0 bg-light text-secondary clear-all">View All</button>
+                                </div>
+
                             </div>
-                            <div class="my-3">
-                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">All</button>
-                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">Burgers</button>
-                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">Slices</button>
-                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">Drinks</button>
-                            </div>
+
                         </div>
 
                         <!--cards-->
-                        <div class="container-fluid product-zone d-flex flex-wrap justify-content-center gap-3">
+                        <div
+                            class="container-fluid product-zone d-flex flex-column flex-wrap justify-content-center gap-3">
+                            <div class="card d-flex flex-row justify-content-center align-items-center">
+                                <div class="w-25 d-flex justify-content-center">
+                                    <i class="bi bi-box-seam"></i>
+                                </div>
+                                <div class="w-25">
+                                    <h3 class="text-info text-sm-center">qwe123</h3>
+                                </div>
+                                <div class="w-25">
+                                    <h3 class="text-secondary">Classic Beef Burger</h3>
+                                </div>
+                                <div class="w-25 w-auto">
+                                    <h3 class="fw-bold">$6.99</h3>
+                                </div>
+                            </div>
 
 
                         </div>
@@ -76,32 +82,23 @@
                     </div>
 
                     <!--Products ordered zone-->
-                    <div class="col col-lg-3 ">
-                        <div class="card h-auto p-3">
-                            <div class="card-text d-flex flex-row justify-content-between">
-                                <span>Your Orders <span
-                                        class="rounded-circle bg-success text-black fw-bold"></span></span>
-                                <button class="border-0 bg-white text-secondary clear-all">Clear All</button>
+                    <div class="col col-lg-3">
+                        <span class="text-black fw-bold">Account Details </span>
+                        <div class="card h-75 p-3 d-flex flex-column">
+                            <div class="w-25 d-flex justify-content-center">
+                                <i class="bi bi-box-seam"></i>
                             </div>
-                            <div class="h-100 d-flex flex-column justify-content-between">
-
-                                <div class="orders-added">
-
-
-                                </div>
-
-
-
-                                <div class="card-footer total">
-
-                                </div>
-                                <div class="d-flex justify-content-center">
-                                    <button class="btn btn-success form-control confirm-order">Confirm Order <i
-                                            class="bi bi-arrow-right"></i>
-                                    </button>
-                                </div>
+                            <div class="w-25">
+                                <h3 class="text-info text-sm-center">qwe123</h3>
+                            </div>
+                            <div class="w-25">
+                                <h3 class="text-secondary">Classic Beef Burger</h3>
+                            </div>
+                            <div class="w-25 w-auto">
+                                <h3 class="fw-bold">$6.99</h3>
                             </div>
                         </div>
+
 
                     </div>
                 </div>
