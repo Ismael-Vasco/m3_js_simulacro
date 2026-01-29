@@ -1,0 +1,10 @@
+.nav-link:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+    text-decoration-color: green;
+}
+
+.btn-white:hover{
+    color: white;
+    background-color: black;
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RestoApp</title>
+
+    <!--Boostrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!--Boostrap Icon-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!--css-->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+    <div class="container-fluid">
+        <div class="row vh-100">
+            <div class="container">
+                <!--Header-->
+                <div class="row h-auto">
+                    <div class="card navbar d-flex flex-row">
+                        <div class="d-flex flex-row">
+                            <div class="text-success mx-3">
+                                <i class="bi bi-fork-knife"></i>
+                            </div>
+                            <div class="d-flex justify-content-center">
+                                <span class="text-black fw-bold text-lg-center">RestoApp</span>
+
+                            </div>
+                        </div>
+                        <div class="d-flex nav">
+                            <div>
+                                <a class="nav-link text-black" href="">Menu</a>
+                            </div>
+                            <div>
+                                <a class="nav-link text-black" href="">My Orders</a>
+                            </div>
+                            <div>
+                                <a class="nav-link text-black" href="">Profile</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--main-->
+                <div class="row mt-3 px-2">
+
+                    <!--cards zone-->
+                    <div class="col col-lg-9 h-100 p-3 d-flex flex-column align-items-center">
+                        <div class="card bg-light w-75 border-0">
+                            <div class="d-flex flex-wrap justify-content-between">
+                                <h1 class="fw-bold">OUR MENU</h1>
+                                <nav class="navbar bg-light">
+                                    <div class="container-fluid">
+                                        <form class="d-flex" role="search">
+                                            <input class="form-control me-2" type="search" placeholder="Search Food"
+                                                aria-label="Search">
+                                        </form>
+                                    </div>
+                                </nav>
+                            </div>
+                            <div class="my-3">
+                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">All</button>
+                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">Burgers</button>
+                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">Slices</button>
+                                <button class="btn btn-white border-1 border-dark rounded-4 fw-bold">Drinks</button>
+                            </div>
+                        </div>
+
+                        <!--cards-->
+                        <div class="container-fluid product-zone d-flex flex-wrap justify-content-center gap-3">
+
+
+                        </div>
+
+
+                    </div>
+
+                    <!--Products ordered zone-->
+                    <div class="col col-lg-3 ">
+                        <div class="card h-auto p-3">
+                            <div class="card-text d-flex flex-row justify-content-between">
+                                <span>Your Orders <span
+                                        class="rounded-circle bg-success text-black fw-bold"></span></span>
+                                <button class="border-0 bg-white text-secondary clear-all">Clear All</button>
+                            </div>
+                            <div class="h-100 d-flex flex-column justify-content-between">
+
+                                <div class="orders-added">
+
+
+                                </div>
+
+
+
+                                <div class="card-footer total">
+
+                                </div>
+                                <div class="d-flex justify-content-center">
+                                    <button class="btn btn-success form-control confirm-order">Confirm Order <i
+                                            class="bi bi-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+
+
+
+
+    <!--JS-->
+    <script type="module" src="./script.js"></script>
+</body>
+
+</html>
